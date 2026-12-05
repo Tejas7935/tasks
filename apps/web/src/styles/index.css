@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "./base.css";
+@import "./layout.css";
+@import "./tasks.css";
+@import "./drawer.css";
+@import "./settings.css";
+@import "./responsive.css";
